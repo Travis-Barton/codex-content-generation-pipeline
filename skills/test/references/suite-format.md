@@ -11,6 +11,7 @@ They live under:
 The suite definition should be stable on disk, while execution should happen through native Codex agent orchestration.
 
 Avoid recursive `codex exec` harnesses for generator/editor/judge loops.
+Shell scripts in `scripts/` may validate or inspect suite manifests and latest reports, but they should not be the place where the multi-agent execution itself happens.
 
 ## Required Fields
 

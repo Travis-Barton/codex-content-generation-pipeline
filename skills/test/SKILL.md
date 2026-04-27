@@ -27,6 +27,11 @@ Then discover suite manifests with:
 - `./scripts/list-test-suites.sh`
 
 That keeps suite definitions stable on disk while the actual execution remains agent-native.
+If you need a quick manifest sanity check from the shell, use:
+
+- `./scripts/run-declarative-suite.sh <suite-manifest>`
+
+That helper validates the manifest and prints the latest saved suite status only. It does not execute the generator/worker/judge loop.
 
 ## Workflow
 

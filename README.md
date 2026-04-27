@@ -40,7 +40,7 @@ The agent TOML files are in:
 
 Start work with `starter_orchestrator` when you want the full loop.
 Use the role-specific agents directly when you want a narrow pass from one specialist.
-Use the `test` skill when you want to run all discovered repo test suites through the shared runner.
+Use the `test` skill when you want to run all discovered repo test suites through the native agent coordinator.
 
 Cron or any external launcher should target the native orchestrator. This plugin does not schedule jobs by itself.
 
@@ -57,6 +57,17 @@ The intended behavior is:
 - artifact files should live in `codex-control/outbox/` and be referenced from control state rather than copied inline through the orchestrator
 - prefer human-readable artifact files when possible and keep machine envelopes light
 - test suites should be declarative and agent-native, with manifests under `tests/agent-suites/`
+
+## E2E Testing
+
+End-to-end agent tests in this repo are declarative and agent-native.
+
+- suite manifests live under `tests/agent-suites/`
+- the app-side `test` skill is the real coordinator
+- generator, worker, and judge stages should write files and pass paths
+- shell helpers should only discover or validate suites
+
+See [tests/README.md](/home/agent/plugins/starter-plugin/tests/README.md) for the testing model.
 
 ## Design Philosophy
 
