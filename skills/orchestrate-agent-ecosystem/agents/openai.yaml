@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Orchestrator"
+  short_description: "Coordinate native research, writing, editing, and HITL roles"
+  default_prompt: "Use $orchestrate-agent-ecosystem to break this task into research, writing, editing, and human-in-the-loop handoffs."

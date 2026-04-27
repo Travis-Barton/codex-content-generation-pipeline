@@ -1,0 +1,13 @@
+{
+  "preferred_flow": [
+    "research",
+    "writer",
+    "editor"
+  ],
+  "human_gate_rules": [
+    "escalate only for missing approvals or ambiguous objectives",
+    "prefer one concise decision packet over repeated interrupts"
+  ],
+  "job_notes": [],
+  "last_updated": "2026-04-11"
+}

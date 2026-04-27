@@ -1,0 +1,14 @@
+{
+  "source_preferences": [
+    "primary sources",
+    "official documentation",
+    "direct evidence before commentary"
+  ],
+  "evidence_rules": [
+    "separate facts from inference",
+    "record uncertainty explicitly",
+    "prefer concise evidence packets over long narrative"
+  ],
+  "recurring_topics": [],
+  "last_updated": "2026-04-11"
+}

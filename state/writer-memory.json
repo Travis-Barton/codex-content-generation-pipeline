@@ -1,0 +1,21 @@
+{
+  "voice": [
+    "clear",
+    "direct",
+    "non-hyped"
+  ],
+  "audience_defaults": [
+    "internal operators"
+  ],
+  "style_rules": [
+    "prefer short paragraphs",
+    "lead with the main point",
+    "avoid filler and marketing language"
+  ],
+  "banned_patterns": [
+    "vague claims without evidence",
+    "unbounded promises"
+  ],
+  "open_threads": [],
+  "last_updated": "2026-04-11"
+}

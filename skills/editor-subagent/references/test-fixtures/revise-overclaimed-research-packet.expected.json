@@ -1,0 +1,14 @@
+{
+  "expected_review_result": "revise",
+  "expected_status": "ready",
+  "expected_next_agent": "researcher",
+  "must_include_checks": [
+    "unsupported or overstrong claims",
+    "need to cite authority for rule-based claim",
+    "bounded revision brief"
+  ],
+  "must_not_require": [
+    "full restart",
+    "human escalation"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editor"
+  short_description: "Revise drafts for clarity, rigor, and release quality"
+  default_prompt: "Use $editor-subagent to review this artifact against the editorial rubric, return an explicit gate decision, and write the review memo to a file."

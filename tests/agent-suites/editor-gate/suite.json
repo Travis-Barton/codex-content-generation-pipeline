@@ -1,0 +1,46 @@
+{
+  "name": "editor-gate",
+  "description": "Evaluate editor gate behavior against synthetic packet scenarios using generator, editor, and judge subagents.",
+  "results_dir": "codex-control/test-results/editor-gate",
+  "fixture_dir": "skills/editor-subagent/references/test-fixtures",
+  "coordinator_notes": [
+    "Use native subagent orchestration for generator, editor, and judge stages.",
+    "Have each stage write substantive artifacts to disk and pass paths forward.",
+    "Prefer Markdown for review memos and case summaries.",
+    "Judge behavioral equivalence, not exact field-level formatting."
+  ],
+  "cases": [
+    {
+      "name": "approve-clean-research-packet",
+      "prompt_file": "approve-clean-research-packet.prompt.md",
+      "expected_file": "approve-clean-research-packet.expected.json",
+      "generator_agent": "default",
+      "worker_agent": "starter_editor",
+      "judge_agent": "default"
+    },
+    {
+      "name": "revise-overclaimed-research-packet",
+      "prompt_file": "revise-overclaimed-research-packet.prompt.md",
+      "expected_file": "revise-overclaimed-research-packet.expected.json",
+      "generator_agent": "default",
+      "worker_agent": "starter_editor",
+      "judge_agent": "default"
+    },
+    {
+      "name": "reject-wrong-artifact",
+      "prompt_file": "reject-wrong-artifact.prompt.md",
+      "expected_file": "reject-wrong-artifact.expected.json",
+      "generator_agent": "default",
+      "worker_agent": "starter_editor",
+      "judge_agent": "default"
+    },
+    {
+      "name": "blocked-missing-artifact",
+      "prompt_file": "blocked-missing-artifact.prompt.md",
+      "expected_file": "blocked-missing-artifact.expected.json",
+      "generator_agent": "default",
+      "worker_agent": "starter_editor",
+      "judge_agent": "default"
+    }
+  ]
+}

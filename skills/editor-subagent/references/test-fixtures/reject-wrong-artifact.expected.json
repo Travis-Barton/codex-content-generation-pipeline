@@ -1,0 +1,13 @@
+{
+  "expected_review_result": "rejected",
+  "expected_status": "blocked",
+  "expected_next_agent": "researcher",
+  "must_include_checks": [
+    "wrong artifact type",
+    "objective not satisfied",
+    "workflow would go down the wrong path"
+  ],
+  "must_not_require": [
+    "minor wording edits as the fix"
+  ]
+}

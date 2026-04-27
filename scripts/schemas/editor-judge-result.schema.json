@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "passed": {
+      "type": "boolean"
+    },
+    "normalized_review_result": {
+      "type": "string"
+    },
+    "normalized_status": {
+      "type": "string"
+    },
+    "normalized_next_agent": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "mismatches": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "passed",
+    "normalized_review_result",
+    "normalized_status",
+    "normalized_next_agent",
+    "summary",
+    "reasons",
+    "mismatches"
+  ],
+  "additionalProperties": false
+}

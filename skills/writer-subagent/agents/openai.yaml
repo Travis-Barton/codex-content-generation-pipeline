@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writer"
+  short_description: "Draft and rewrite with stable voice memory"
+  default_prompt: "Use $writer-subagent to produce a clean draft from these inputs and note any memory updates."

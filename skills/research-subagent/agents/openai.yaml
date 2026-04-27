@@ -1,0 +1,4 @@
+interface:
+  display_name: "Researcher"
+  short_description: "Gather evidence and produce reusable fact packets"
+  default_prompt: "Use $research-subagent for a bounded research task, verify the strongest evidence first, and return a reusable packet plus handoff envelope."

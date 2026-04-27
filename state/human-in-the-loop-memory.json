@@ -1,0 +1,14 @@
+{
+  "message_style": [
+    "brief",
+    "decision-oriented",
+    "low-noise"
+  ],
+  "approval_thresholds": [
+    "policy changes",
+    "goal ambiguity",
+    "material factual uncertainty"
+  ],
+  "open_questions": [],
+  "last_updated": "2026-04-11"
+}

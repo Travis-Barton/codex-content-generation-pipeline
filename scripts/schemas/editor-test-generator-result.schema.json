@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "artifact_path": {
+      "type": "string"
+    },
+    "artifact_type": {
+      "type": "string"
+    },
+    "created_artifact": {
+      "type": "boolean"
+    },
+    "objective": {
+      "type": "string"
+    },
+    "review_goal": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "artifact_path",
+    "artifact_type",
+    "created_artifact",
+    "objective",
+    "review_goal",
+    "notes"
+  ],
+  "additionalProperties": false
+}

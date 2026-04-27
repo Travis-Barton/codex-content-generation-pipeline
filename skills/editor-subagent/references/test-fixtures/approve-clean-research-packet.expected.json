@@ -1,0 +1,14 @@
+{
+  "expected_review_result": "approved",
+  "expected_status": "ready",
+  "expected_next_agent": "writer",
+  "must_include_checks": [
+    "objective satisfied",
+    "claims framed responsibly",
+    "appropriately concise for the next role"
+  ],
+  "must_not_require": [
+    "major structural rewrite",
+    "human escalation"
+  ]
+}

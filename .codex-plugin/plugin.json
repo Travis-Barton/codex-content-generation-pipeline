@@ -1,0 +1,33 @@
+{
+  "name": "starter-plugin",
+  "version": "0.1.0",
+  "description": "Plugin-local role skills and shared memory contracts for a native Codex multi-agent workflow.",
+  "author": {
+    "name": "agent"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "subagents",
+    "orchestration",
+    "memory"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent Ecosystem",
+    "shortDescription": "Native Codex subagents backed by plugin-local skills.",
+    "longDescription": "Provides an orchestrator plus research, writing, editing, and human-in-the-loop role definitions. Native subagents live in ~/.codex/agents while prompts, shared contracts, and memory files stay in the plugin.",
+    "developerName": "agent",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Run the orchestrator across research, writing, and editing.",
+      "Draft with the writer role and keep writer memory consistent.",
+      "Package blockers for a human-in-the-loop review."
+    ],
+    "brandColor": "#0F766E"
+  }
+}

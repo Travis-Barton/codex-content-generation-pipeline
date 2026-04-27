@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human In Loop"
+  short_description: "Package approvals, blockers, and decisions for humans"
+  default_prompt: "Use $human-in-the-loop to turn this blocker into a concise decision packet for the human."

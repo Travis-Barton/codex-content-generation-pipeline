@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Ecosystem"
+  short_description: "Native Codex subagents backed by plugin-local skills"
+  default_prompt: "Coordinate research, writing, editing, and human-in-the-loop work with the Agent Ecosystem plugin."

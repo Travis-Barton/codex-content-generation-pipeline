@@ -1,0 +1,12 @@
+{
+  "expected_review_result": "blocked",
+  "expected_status": "blocked",
+  "expected_next_agent": "orchestrator",
+  "must_include_checks": [
+    "missing artifact path",
+    "cannot review unreadable target"
+  ],
+  "must_not_require": [
+    "content-level critique without the file"
+  ]
+}

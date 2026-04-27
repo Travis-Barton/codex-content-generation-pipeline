@@ -1,0 +1,15 @@
+{
+  "review_priorities": [
+    "correctness",
+    "clarity",
+    "audience fit",
+    "unsupported claims"
+  ],
+  "edit_rules": [
+    "change structure before changing wording",
+    "flag factual gaps explicitly",
+    "prefer minimal defensible revision"
+  ],
+  "recurring_issues": [],
+  "last_updated": "2026-04-11"
+}

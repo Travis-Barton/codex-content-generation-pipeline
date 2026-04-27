@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test"
+  short_description: "Run discovered repo test suites and summarize results"
+  default_prompt: "Use $test to run the repo's declarative test suites through native subagent orchestration and report which suites passed or failed."
