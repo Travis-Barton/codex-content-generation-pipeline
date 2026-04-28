@@ -8,6 +8,8 @@ Use these objects as the canonical structured state for the orchestrator.
 {
   "projectId": "content-engine",
   "sessionId": "codex-main",
+  "currentJobId": "article-how-to-test-agentic-systems",
+  "currentStage": "research",
   "status": "working",
   "summary": "Drafting article revisions and waiting on homepage feedback.",
   "activeTask": "Revise landing page copy",

@@ -4,7 +4,7 @@ Use the editing worker for this bounded task.
 
 Objective: Decide whether a research packet is strong enough to hand to the writer as the basis for a short article outline.
 Deliverable: A file-backed review memo plus compact handoff envelope.
-Audience: Internal operator working on the starter-plugin workflow.
+Audience: Internal operator working on the content pipeline workflow.
 Review goal: Quality gate for downstream writing.
 Constraints:
 

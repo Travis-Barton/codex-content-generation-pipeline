@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 
-REPO_ROOT = Path("/home/agent/plugins/starter-plugin")
+REPO_ROOT = Path(__file__).resolve().parent.parent
 REQUIRED_TOP_LEVEL_FIELDS = [
     "name",
     "description",

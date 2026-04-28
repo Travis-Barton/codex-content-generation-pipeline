@@ -30,7 +30,7 @@ Shell scripts in `scripts/` may validate or inspect suite manifests and latest r
       "prompt_file": "approve-clean-research-packet.prompt.md",
       "expected_file": "approve-clean-research-packet.expected.json",
       "generator_agent": "default",
-      "worker_agent": "starter_editor",
+      "worker_agent": "editor",
       "judge_agent": "default"
     }
   ]

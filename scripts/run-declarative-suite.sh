@@ -6,4 +6,6 @@ if [[ $# -ne 1 ]]; then
   exit 2
 fi
 
-exec python3 /home/agent/plugins/starter-plugin/scripts/run-declarative-suite.py "$1"
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+exec python3 "$ROOT_DIR/scripts/run-declarative-suite.py" "$1"

@@ -15,7 +15,7 @@
       "prompt_file": "approve-clean-research-packet.prompt.md",
       "expected_file": "approve-clean-research-packet.expected.json",
       "generator_agent": "default",
-      "worker_agent": "starter_editor",
+      "worker_agent": "editor",
       "judge_agent": "default"
     },
     {
@@ -23,7 +23,7 @@
       "prompt_file": "revise-overclaimed-research-packet.prompt.md",
       "expected_file": "revise-overclaimed-research-packet.expected.json",
       "generator_agent": "default",
-      "worker_agent": "starter_editor",
+      "worker_agent": "editor",
       "judge_agent": "default"
     },
     {
@@ -31,7 +31,7 @@
       "prompt_file": "reject-wrong-artifact.prompt.md",
       "expected_file": "reject-wrong-artifact.expected.json",
       "generator_agent": "default",
-      "worker_agent": "starter_editor",
+      "worker_agent": "editor",
       "judge_agent": "default"
     },
     {
@@ -39,7 +39,7 @@
       "prompt_file": "blocked-missing-artifact.prompt.md",
       "expected_file": "blocked-missing-artifact.expected.json",
       "generator_agent": "default",
-      "worker_agent": "starter_editor",
+      "worker_agent": "editor",
       "judge_agent": "default"
     }
   ]

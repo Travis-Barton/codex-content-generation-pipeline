@@ -1,8 +1,8 @@
-# starter-plugin
+# content-generation-pipeline
 
 Hybrid multi-agent scaffold for Codex.
 
-Repo-level agent workflow policy lives in [AGENTS.md](/home/agent/plugins/starter-plugin/AGENTS.md).
+Repo-level agent workflow policy lives in [AGENTS.md](AGENTS.md).
 
 ## What lives where
 
@@ -12,11 +12,11 @@ Repo-level agent workflow policy lives in [AGENTS.md](/home/agent/plugins/starte
 
 ## Native agents
 
-- `starter_orchestrator`: coordinates the workflow and decides when to delegate
-- `starter_researcher`: gathers evidence and source-backed findings
-- `starter_writer`: turns inputs into structured drafts
-- `starter_editor`: revises drafts for clarity, correctness, and release quality
-- `starter_human_in_the_loop`: packages questions, approvals, and status for a human
+- `orchestrator`: coordinates the workflow and decides when to delegate
+- `researcher`: gathers evidence and source-backed findings
+- `writer`: turns inputs into structured drafts
+- `editor`: revises drafts for clarity, correctness, and release quality
+- `human_in_the_loop`: packages questions, approvals, and status for a human
 
 The agent TOML files are in:
 
@@ -38,7 +38,7 @@ The agent TOML files are in:
 
 ## Suggested use
 
-Start work with `starter_orchestrator` when you want the full loop.
+Start work with `orchestrator` when you want the full loop.
 Use the role-specific agents directly when you want a narrow pass from one specialist.
 Use the `test` skill when you want to run all discovered repo test suites through the native agent coordinator.
 
@@ -67,7 +67,7 @@ End-to-end agent tests in this repo are declarative and agent-native.
 - generator, worker, and judge stages should write files and pass paths
 - shell helpers should only discover or validate suites
 
-See [tests/README.md](/home/agent/plugins/starter-plugin/tests/README.md) for the testing model.
+See [tests/README.md](tests/README.md) for the testing model.
 
 ## Design Philosophy
 

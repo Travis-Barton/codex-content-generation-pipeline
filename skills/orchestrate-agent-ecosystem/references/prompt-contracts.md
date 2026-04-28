@@ -6,6 +6,41 @@ This file answers the practical question: what prompt packets need to exist on t
 
 These are the messages external automation should send into the persistent Codex session. They are intentionally short and state-driven.
 
+### New Job Packet
+
+Use `job-packet-template.md` as the canonical shape for starting or re-scoping real work.
+
+Minimum expectation:
+
+- identify the job
+- identify the audience
+- identify the stage to start from
+- identify artifact destinations
+- identify the workflow
+- identify what counts as done
+
+Example wrapper prompt:
+
+```text
+New job packet.
+Adopt the attached job as the active objective.
+Update structured state to reflect the new assignment.
+Begin at the requested starting stage.
+Use the provided artifact paths as canonical destinations.
+Do not invent a different workflow unless the packet is incomplete or contradictory.
+If the packet is incomplete, convert the gap into a structured ask.
+Before you stop, either:
+- update state and delegate the first stage
+- or update state and emit a structured ask explaining why execution cannot begin
+```
+
+Expected first-turn effects:
+
+- `status.json` reflects the new active job instead of the previous idle objective
+- the current stage is set from `starting_stage`
+- if the packet is actionable, the first worker packet is sent or prepared
+- if the packet is not actionable, `asks.json` explains the smallest blocking gap
+
 ### Heartbeat Check
 
 ```text
@@ -154,5 +189,11 @@ The plugin/orchestrator needs to fill in:
 - latest stand-up
 - approval-required actions
 - worker packets with specific objectives, constraints, and artifacts
+
+On a new job packet specifically, the orchestrator also needs to fill in:
+
+- the active `job_id`
+- the current stage
+- the first concrete next action taken
 
 That split keeps OpenClaw thin and keeps Codex responsible for execution and state.

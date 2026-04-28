@@ -12,6 +12,7 @@ Use this skill as the operating manual for the native Codex orchestrator subagen
 Read these files before planning work:
 
 - `references/agent-roster.md`
+- `references/job-packet-template.md`
 - `references/operator-flow.md`
 - `references/state-schemas.md`
 - `references/prompt-contracts.md`
@@ -47,12 +48,40 @@ Treat worker artifacts as file-backed cargo, not inline conversation payloads.
 
 Support these loops:
 
+0. New job intake
 1. Heartbeat watchdog
 2. Pre-stand-up prep
 3. Nightly stand-up review
 4. Weekly summary
 
 When external automation sends one of these prompts, follow the matching template in `references/prompt-contracts.md`.
+
+## New Job Intake
+
+When a valid new job packet arrives, treat it as an execution trigger, not just a read-only briefing.
+
+Before ending the intake turn, do at least one of these:
+
+1. update structured state to reflect the new active job
+2. delegate the starting stage to the appropriate worker
+3. emit a structured ask if the packet is incomplete or contradictory
+
+A valid job packet should not end in a silent no-op.
+
+If the packet is complete enough to proceed:
+
+1. set the active objective in structured state
+2. record the `job_id`
+3. record the current stage from `starting_stage`
+4. set status to `working` unless the packet explicitly implies `waiting` or `blocked`
+5. treat `results_dir` and `artifacts` as the canonical destinations
+6. kick off the first worker handoff for the starting stage when role isolation helps
+
+If the packet is incomplete:
+
+1. update state as far as truthfully possible
+2. create the smallest structured ask needed to continue
+3. do not pretend the job is actively progressing if the missing field prevents action
 
 ## Worker Delegation Workflow
 

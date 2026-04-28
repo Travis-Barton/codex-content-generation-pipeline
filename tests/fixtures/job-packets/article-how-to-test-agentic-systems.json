@@ -1,0 +1,42 @@
+{
+  "job_id": "article-how-to-test-agentic-systems",
+  "title": "How to Test Agentic Systems",
+  "objective": "Create an approved article draft about how to test agentic systems.",
+  "audience": "technical readers interested in multi-agent workflows",
+  "starting_stage": "research",
+  "results_dir": "codex-control/test-artifacts/content-workflow/article-how-to-test-agentic-systems",
+  "done_when": "The final draft exists and the draft gate is approved.",
+  "context": "This job turns a saved blog idea into a real orchestrator assignment. It should explain why agentic systems are better tested in their native workflow shape than through brittle nested CLI harnesses.",
+  "constraints": [
+    "Prefer concrete examples from this repo's testing refactor.",
+    "Keep the tone practical, technical, and readable by engineers.",
+    "Do not publish automatically.",
+    "Use file-backed artifacts and path-based handoffs at every stage."
+  ],
+  "inputs": [
+    "codex-control/outbox/blog-topic-how-to-test-agentic-systems.md",
+    "tests/agent-suites/editor-gate/suite.json",
+    "skills/orchestrate-agent-ecosystem/references/job-packet-template.md"
+  ],
+  "artifacts": {
+    "research_packet": "codex-control/test-artifacts/content-workflow/article-how-to-test-agentic-systems/research.json",
+    "draft": "codex-control/test-artifacts/content-workflow/article-how-to-test-agentic-systems/draft.md",
+    "review_memo": "codex-control/test-artifacts/content-workflow/article-how-to-test-agentic-systems/review.md",
+    "final_draft": "codex-control/test-artifacts/content-workflow/article-how-to-test-agentic-systems/final.md"
+  },
+  "workflow": [
+    "research",
+    "research_gate",
+    "draft",
+    "draft_gate",
+    "finalize"
+  ],
+  "approval_required_for": [
+    "public_publish"
+  ],
+  "notes": [
+    "This packet is for orchestrator workflow testing, not for automatic publication.",
+    "OpenClaw should be able to hand this packet to the orchestrator as a first real article job.",
+    "The orchestrator should treat the listed artifact paths as canonical destinations."
+  ]
+}

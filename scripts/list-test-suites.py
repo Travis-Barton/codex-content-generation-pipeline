@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 
-ROOT = Path("/home/agent/plugins/starter-plugin")
+ROOT = Path(__file__).resolve().parent.parent
 SUITES_DIR = ROOT / "tests" / "agent-suites"
 
 

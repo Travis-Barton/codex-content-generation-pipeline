@@ -11,7 +11,7 @@ Each case has:
 
 ## How To Use
 
-Give a `.prompt.md` file to `starter_editor` as the review target or use it to generate a temporary packet for a fuller end-to-end test.
+Give a `.prompt.md` file to `editor` as the review target or use it to generate a temporary packet for a fuller end-to-end test.
 
 The important assertion is whether the editor returns the expected decision:
 
